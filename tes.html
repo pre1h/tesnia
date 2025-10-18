@@ -1,0 +1,222 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Tesnia — a quiet, honest page</title>
+  <style>
+    :root{
+      --bg:#fff5f8;
+      --card:#ffeef6;
+      --text:#3b2b2b;
+      --muted:#8b6b6b;
+      --accent:#ff7ab6;
+      --maxw:820px;
+      --radius:14px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#fff);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(200,120,160,0.12);
+      padding:34px;
+      box-sizing:border-box;
+      border:1px solid rgba(255,122,182,0.12);
+    }
+    header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+    .logo{
+      width:72px;height:72px;border-radius:10px;background:linear-gradient(135deg,#ffd6ea,#ffdcee);
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#b03b6b;font-size:18px
+    }
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .meta{font-size:13px;color:var(--muted);margin-bottom:18px}
+    .section{background:rgba(255,255,255,0.6);padding:18px;border-radius:10px;margin-bottom:14px}
+    .section h2{margin-top:0;margin-bottom:8px;font-size:18px;color:#5b2736}
+    .section p{line-height:1.6;margin:6px 0;color:var(--text)}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:14px;font-size:13px;color:var(--muted);text-align:center}
+    .passwordBox{display:flex;gap:8px;align-items:center;justify-content:center;flex-direction:column;padding:28px}
+    input[type=password]{padding:10px 12px;border-radius:8px;border:1px solid rgba(130,70,90,0.12);width:260px;font-size:16px}
+    button.btn{background:var(--accent);border:none;padding:10px 14px;border-radius:8px;color:white;font-weight:600;cursor:pointer}
+    .note{font-size:13px;color:#7a4f5f}
+    pre{white-space:pre-wrap;font-family:inherit}
+    @media(max-width:520px){.wrap{padding:20px}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="wrap" id="wrap">
+    <header>
+      <div class="logo">T</div>
+      <div>
+        <h1>For Tesnia</h1>
+        <p class="lead">A simple, honest page. Pink. Quiet. True. — Password protected</p>
+        <div class="meta">Made by someone who wants to keep the memory safe.</div>
+      </div>
+    </header><div id="gate" class="section passwordBox">
+  <div class="note">This page is private. Enter the password to view everything.</div>
+  <input id="pw" type="password" placeholder="Enter password" />
+  <div style="display:flex;gap:8px">
+    <button class="btn" onclick="checkPW()">Open</button>
+  </div>
+  <div class="small" style="margin-top:8px">Hint: same old password you like.</div>
+</div>
+
+<div id="content" style="display:none">
+
+  <section class="section">
+    <h2>Why this exists</h2>
+    <p>This is a page written simply for Tesnia — everything said here is honest and pulled from conversations, moments, and the quiet parts that were shared. It's not dramatic. It doesn't try to be poetic. It's just a record: how things started, what changed, and what it felt like to watch it shift.</p>
+  </section>
+
+  <section class="section">
+    <h2>How we met</h2>
+    <p>You first met at tuition in 2023. She was quiet at first, shy — the kind of person who kept things inside and smiled in small ways. Over time you started chatting, texting more and more until it felt like you both understood a rhythm. There was an easy, honest connection.</p>
+  </section>
+
+  <section class="section">
+    <h2>The reel — "Do you want to be besties?"</h2>
+    <p>Then she posted that reel saying, "Do you want to be besties?" You read it differently — you heard hope in it. You heard something that felt like more than friendship. For you, that reel wasn't casual; it felt like invitation. That small moment mattered.</p>
+  </section>
+
+  <section class="section">
+    <h2>The night of the exam</h2>
+    <p>There was a night — the night of an English exam — when her dad found your chats. That changed things. After the discovery, everything felt sharper and more fragile. For a while, she still talked to you, but the tone shifted. You remember clinging to the small messages, trying to keep what you had.</p>
+  </section>
+
+  <section class="section">
+    <h2>Board exams and distance</h2>
+    <p>Even after the boards, you tried. You stayed in touch. But once you went to India, the messages started to fade. The kinds of late-night talks and small jokes you two shared became rare. That distance was not only physical — it felt emotional. At first, she seemed okay, but the replies became less frequent and less warm.</p>
+  </section>
+
+  <section class="section">
+    <h2>Ignored, then blocked</h2>
+    <p>It hurt the most when she started ignoring you. You tried to reach out and found yourself blocked. That moment — being blocked by someone who once wanted to be close — is the kind of small cruelty that echoes. You saw her online, active, replying to others — sometimes to a friend, sometimes to messages that seemed less important than yours — and it felt like another kind of loss.</p>
+  </section>
+
+  <section class="section">
+    <h2>Accounts, replies, and the new normal</h2>
+    <p>She made a new account for you eventually. For a little while you two texted again. But it wasn't the same — the vibe, the old spark, what you once had — those were gone. Now she texts once or twice a day. That's a huge change from before. The conversations are shorter, careful. It's more like polite distance than the easy closeness you had.</p>
+  </section>
+
+  <section class="section">
+    <h2>How she treated you</h2>
+    <p>Sometimes, the way she treated you over text felt like how she treated her boyfriend. That was confusing and painful — seeing the words you said to each other treated casually, like you were just another person in her inbox. You tried different ways to express your feelings. She rejected them. Rejection felt blunt and final.</p>
+  </section>
+
+  <section class="section">
+    <h2>The role of others</h2>
+    <p>You cried to Analin and asked her to text Tesnia from her main account so you could hear back. You did this because it mattered — because having someone else reach out felt like a small chance to reconnect. At some point, when Analin texted, Tesnia replied quickly; when you texted, she blocked. That double standard stung.</p>
+  </section>
+
+  <section class="section">
+    <h2>Your feelings — plain and true</h2>
+    <p>You're asking for an honest record: how it felt when someone who was once close became distant. You're not trying to paint her as a villain. You're not trying to shame anyone. You want to tell the truth about the coldness that came and the ways you tried to hold on. The ache of watching someone move on — or change — while you're still trying to figure it out is its own kind of grief.</p>
+  </section>
+
+  <section class="section">
+    <h2>What you remember best</h2>
+    <p>You remember how she was at tuition, how shy she once was; how small messages could mean a lot; the weird thrill of that reel that changed everything in your head. You remember the safety of late-night chats and how suddenly it stopped feeling safe when the messages stopped coming back. Small things became large — a delivered tick, a read receipt, the time she was online but didn't open your message.</p>
+  </section>
+
+  <section class="section">
+    <h2>Why you wrote this</h2>
+    <p>This page is not about revenge or getting attention. It's about putting words somewhere they won't vanish. Conversations disappear. Screenshots get lost. Memory gets fuzzy. Writing it down — putting it on a quiet page with a little password — felt like the right thing to do. A place to be honest about what happened, how it felt, and what you learned.</p>
+  </section>
+
+  <section class="section">
+    <h2>How it looked from your side</h2>
+    <p>From where you were standing, it looked like this: two people who once matched, who laughed at the same things, who texted often. Then one day, fewer messages. Then silence. Then blocking. Then a slow, awkward reopening on a new account that never reached the same heat. You tried to read meaning into the little replies, the timing, the words. You asked yourself what you did wrong. You asked what changed.</p>
+  </section>
+
+  <section class="section">
+    <h2>What you tried</h2>
+    <p>You tried to express feelings in different ways — small confessions, messages that tried to be brave. You asked questions. You waited for replies. You reached out through friends when direct contact stopped. You held onto the memory of how things were, hoping it could be regained. You were raw and honest in your effort.</p>
+  </section>
+
+  <section class="section">
+    <h2>When it felt unfair</h2>
+    <p>It felt unfair when her dad's involvement complicated everything — you didn't like him, and you saw him as part of the reason things changed. You were angry at that interference, and you were also angry at yourself for still caring. You felt rejected not only by her but by circumstance, by adults, by rules that weren't yours.</p>
+  </section>
+
+  <section class="section">
+    <h2>Watching her be active online</h2>
+    <p>Seeing her online — active, replying to others, laughing in messages — when you were the one blocked or ignored, was a small and constant pain. It made the absence heavier. It made you question the value of your attempts to stay close. Those moments will sting for a while, and that's allowed. This page lets you name that sting without sounding dramatic.</p>
+  </section>
+
+  <section class="section">
+    <h2>What you learned (so far)</h2>
+    <p>You're still learning. You learned that feelings don't always get returned, and that good memories can exist alongside hurt. You learned that people change and that sometimes it's not about anything you did. You learned how to hold sadness without letting it define every part of your day. Most importantly: you learned that you can write it down and be honest about it.</p>
+  </section>
+
+  <section class="section">
+    <h2>Simple things that mattered</h2>
+    <p>Small gestures mattered — a quick text, a late-night meme, a voice note. You remember them because they were ordinary and real. You want to remind yourself that ordinary things can mean a lot, and losing them doesn't mean they were never true.</p>
+  </section>
+
+  <section class="section">
+    <h2>On rejection</h2>
+    <p>Rejection felt sharp. She rejected your confessions. She shut doors. You felt exposed and foolish. But rejection also taught you to be clearer about what you want and who you are. It's uncomfortable and honest; it changes how you approach things in the future.</p>
+  </section>
+
+  <section class="section">
+    <h2>Current status — short and real</h2>
+    <p>Right now, you rarely talk. When you do, you leave messages on delivered. She replies once or twice a day at most. The old closeness is gone. The new normal is distant and careful, and the grief for what used to be is real.</p>
+  </section>
+
+  <section class="section">
+    <h2>A note about blame</h2>
+    <p>This is not a place to point fingers and destroy someone. It's a place to record what happened and how it felt. There are no villains here — only decisions, consequences, and the messy truth of human relationships. You are allowing yourself to feel without turning the story into something cruel.</p>
+  </section>
+
+  <section class="section">
+    <h2>What you wish you could tell her</h2>
+    <p>You wish you could tell her: that you miss the way things were, that you felt something real, that you didn't mean to complicate anything, and that you tried to be brave and honest. You would tell her that blocking hurt, that the silence was heavy, and that you kept hoping for at least one clear answer. You would say thank you for the good times and goodbye to the rest, if that's what it had to be.</p>
+  </section>
+
+  <section class="section">
+    <h2>A quiet goodbye (not bitter)</h2>
+    <p>If this is goodbye, then this is the page where the goodbye is written calmly. No shouting. No public drama. Just an honest closing paragraph — I remember you, I remember us, I tried. I'm sad, but I still wish you the best. That's it. A sad note. A clear one.</p>
+  </section>
+
+  <section class="section">
+    <h2>Final words</h2>
+    <p>This page is for holding memory. It's small, pink, and honest. It keeps what happened recorded so you have a place to come back to when you need to remember the truth of what you felt. You don't have to share it. It's private. It's yours.</p>
+  </section>
+
+  <footer>
+    <div class="small">Made with care. Password was: <strong>tes&lt;3</strong></div>
+  </footer>
+</div>
+
+  </div>  <script>
+    function checkPW(){
+      var v = document.getElementById('pw').value || '';
+      // password is tes<3
+      if(v.trim() === 'tes<3'){
+        document.getElementById('gate').style.display='none';
+        document.getElementById('content').style.display='block';
+        window.scrollTo(0,0);
+      } else {
+        alert('Wrong password. Try again.');
+      }
+    }
+    // optional: allow Enter
+    document.getElementById('pw').addEventListener('keydown', function(e){ if(e.key === 'Enter') checkPW(); });
+  </script></body>
+</html>
